@@ -1,0 +1,76 @@
+@import "tailwindcss";
+:root {
+  --maincolor: rgba(4, 4, 4, 0.92);
+}
+html {
+  overflow-x: hidden;
+}
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  background: white;
+  animation: bgChange 5s infinite alternate;
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  /* background-color: var(--maincolor); */
+  /* background-color: #262523; */
+}
+.bgboshqa {
+  background: white;
+  animation: textColorChange 9s infinite alternate;
+}
+@keyframes bgChange {
+  from {
+    background: rgb(225, 228, 175);
+  }
+  to {
+    background: #eaf27c;
+  }
+}
+@keyframes textColorChange {
+  from {
+    background: #bbbbbe;
+  }
+  to {
+    background: rgb(37, 35, 35);
+  }
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+.card {
+  width: 100px;
+  height: 100px;
+  border-radius: 1rem;
+  background-color: #4158d0;
+  background-image: linear-gradient(
+    43deg,
+    #a8ed80 0%,
+    #e6fb88 46%,
+    #ffcc70 100%
+  );
+  box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset,
+    rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset,
+    rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px,
+    rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px,
+    rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+
+.cardproject {
+  max-width: 690px;
+  width: 100%;
+  height: 254px;
+  border-radius: 50px;
+  background: #212121;
+  box-shadow: 20px 20px 60px #bebebe, -20px -20px 60px #ffffff;
+}
